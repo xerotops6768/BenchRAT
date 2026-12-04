@@ -1,3 +1,4 @@
+# CAN BE RAN ON LINUX AND WINDOWS!!! its vibecoded also used multiple agents to make it (was too big to make it myself and im mostly busy everyday so yeah :D) still works fine ig.
 before anything, download link: https://limewire.com/d/jHnzS#fWZDZFeW4J (fully open source nothing obfuscated)
 
 <div align="center">
