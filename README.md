@@ -274,9 +274,9 @@ BenchRAT/
 
 ## Documentation
 
-- **[docs/USAGE.md](docs/USAGE.md)** — full manual: modules, connection
+- **USAGE.md** — full manual: modules, connection
   behaviour, payload builder, remote desktop, atlas, changelog v3 → v8
-- **[docs/CAPABILITIES.md](docs/CAPABILITIES.md)** — what was verified, how,
+- **CAPABILITIES.md** — what was verified, how,
   and what each routine returned
 
 ## Disclaimer
